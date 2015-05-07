@@ -1,0 +1,3 @@
+Welcome to the wiki!
+
+这个 wiki 应该放些和 Linux 生活密切相关的东西……
